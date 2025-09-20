@@ -1,0 +1,31 @@
+{
+    "name": "lab05_3-crud-auth",
+    "version": "1.0.0",
+    "description": "CRUD Supplier & Product with Authentication (Session, Cookie) using Node.js, Express, MongoDB, EJS",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "dev": "nodemon app.js"
+    },
+    "keywords": [
+        "nodejs",
+        "express",
+        "mongodb",
+        "crud",
+        "session",
+        "ejs"
+    ],
+    "author": "lehuynhnhu-git",
+    "license": "MIT",
+    "dependencies": {
+        "bcryptjs": "^2.4.3",
+        "dotenv": "^16.3.1",
+        "ejs": "^3.1.10",
+        "express": "^4.19.2",
+        "express-session": "^1.17.3",
+        "mongoose": "^7.6.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.0"
+    }
+}

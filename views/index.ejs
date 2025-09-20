@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Lab05_3</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <%- include('partials/header') %>
+
+        <div class="container">
+            <h1>Welcome to Lab05_3</h1>
+            <p>This is the homepage of the CRUD + Authentication project.</p>
+
+            <ul>
+                <% if (!session || !session.user) { %>
+                    <li><a href="/login">🔑 Login</a></li>
+                    <li><a href="/register">📝 Register</a></li>
+                    <% } else { %>
+                        <li><a href="/profile">👤 Profile</a></li>
+                        <li><a href="/logout">🚪 Logout</a></li>
+                        <li><a href="/suppliers">🏢 Manage Suppliers</a></li>
+                        <li><a href="/products">📦 Manage Products</a></li>
+                        <% } %>
+            </ul>
+        </div>
+
+        <%- include('partials/footer') %>
+</body>
+
+</html>

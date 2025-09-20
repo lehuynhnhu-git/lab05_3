@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <%- include('partials/header') %>
+
+        <div class="container">
+            <h2>User Profile</h2>
+
+            <% if (user) { %>
+                <table>
+                    <tr>
+                        <th>Username</th>
+                        <td>
+                            <%= user.username %>
+                        </td>
+                    </tr>
+                    <% if (user.email) { %>
+                        <tr>
+                            <th>Email</th>
+                            <td>
+                                <%= user.email %>
+                            </td>
+                        </tr>
+                        <% } %>
+                            <% if (user.phone) { %>
+                                <tr>
+                                    <th>Phone</th>
+                                    <td>
+                                        <%= user.phone %>
+                                    </td>
+                                </tr>
+                                <% } %>
+                </table>
+
+                <p style="margin-top:20px;">
+                    <a href="/logout">🚪 Logout</a>
+                </p>
+                <% } else { %>
+                    <p>You are not logged in. <a href="/login">Login</a></p>
+                    <% } %>
+        </div>
+
+        <%- include('partials/footer') %>
+</body>
+
+</html>
